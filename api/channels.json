@@ -1,0 +1,23 @@
+[
+  {
+    "name": "BOSS直聘",
+    "url": "https://www.zhipin.com/",
+    "status": 200,
+    "title": "BOSS直聘-找工作BOSS直聘直接谈！招聘求职找工作！",
+    "verified_at": "2026-12-14T00:47:46+08:00"
+  },
+  {
+    "name": "猎聘",
+    "url": "https://www.liepin.com/",
+    "status": 200,
+    "title": "【猎聘】-招聘_找工作_求职_企业招人平台",
+    "verified_at": "2026-12-14T00:47:46+08:00"
+  },
+  {
+    "name": "前程无忧",
+    "url": "https://www.51job.com/",
+    "status": 200,
+    "title": "招聘网_人才网_找工作_求职_上前程无忧",
+    "verified_at": "2026-12-14T00:47:47+08:00"
+  }
+]

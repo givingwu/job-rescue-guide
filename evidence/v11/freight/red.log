@@ -1,0 +1,79 @@
+/Users/mountainwu/orca/workspaces/job-rescue-guide/volute/.venv/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+FFFFFFFF
+======================================================================
+FAIL: test_freight_context (api.test_events.Events.test_freight_context) (jd='与公司签订贷款协议购车跑货运，车辆挂靠公司名下')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mountainwu/orca/workspaces/job-rescue-guide/volute/api/test_events.py", line 168, in test_freight_context
+    self.assertTrue(result["risk"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_freight_context (api.test_events.Events.test_freight_context) (jd='办理贷款手续后购买指定货车')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mountainwu/orca/workspaces/job-rescue-guide/volute/api/test_events.py", line 168, in test_freight_context
+    self.assertTrue(result["risk"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_freight_context (api.test_events.Events.test_freight_context) (jd='先签分期付款合同，再买车跑货运')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mountainwu/orca/workspaces/job-rescue-guide/volute/api/test_events.py", line 168, in test_freight_context
+    self.assertTrue(result["risk"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_freight_context (api.test_events.Events.test_freight_context) (jd='分期36期购买一辆货车')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mountainwu/orca/workspaces/job-rescue-guide/volute/api/test_events.py", line 168, in test_freight_context
+    self.assertTrue(result["risk"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_freight_context (api.test_events.Events.test_freight_context) (jd='司机须购车并挂靠公司名下')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mountainwu/orca/workspaces/job-rescue-guide/volute/api/test_events.py", line 168, in test_freight_context
+    self.assertTrue(result["risk"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_freight_context (api.test_events.Events.test_freight_context) (jd='入职必须将自有车辆挂靠到公司名下')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mountainwu/orca/workspaces/job-rescue-guide/volute/api/test_events.py", line 168, in test_freight_context
+    self.assertTrue(result["risk"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_freight_context (api.test_events.Events.test_freight_context) (jd='不收押金，但须签订贷款合同后购车')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mountainwu/orca/workspaces/job-rescue-guide/volute/api/test_events.py", line 168, in test_freight_context
+    self.assertTrue(result["risk"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_freight_context (api.test_events.Events.test_freight_context) (jd='先购车跑货运，车款分期偿还')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mountainwu/orca/workspaces/job-rescue-guide/volute/api/test_events.py", line 168, in test_freight_context
+    self.assertTrue(result["risk"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: [] is not true
+
+----------------------------------------------------------------------
+Ran 1 test in 0.042s
+
+FAILED (failures=8)

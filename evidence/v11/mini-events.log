@@ -1,0 +1,84 @@
+
+> mini@1.0.0 build
+> node ../sync.mjs && taro build --type weapp
+
+👽 Taro v4.1.9
+
+Tips:
+1. 建议开启持久化缓存功能，能有效提升二次编译速度，详情请参考: https://docs.taro.zone/docs/config-detail#cache。
+
+
+
+● Webpack █████████████████████████  (0%)  
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (10%) 0/5 entries 5/5 dependencie
+s 0/5 modules 1 active 
+ babel-loader › src/app.config.ts
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (20%) 1/5 entries 5/5 dependencie
+s 1/5 modules 4 active 
+ ...l-loader › node_modules/@tarojs/webpack5-runner/dist/template/custom-wrapp
+er.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (21%) 1/5 entries 19/19 dependenc
+ies 2/16 modules 14 active 
+ css-loader › postcss-loader › src/pages/index/style.css
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (21%) 1/5 entries 29/90 dependenc
+ies 2/22 modules 15 active 
+ babel-loader › node_modules/@tarojs/runtime/dist/env.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (21%) 1/5 entries 252/269 depende
+ncies 14/79 modules 39 active 
+ babel-loader › src/pages/index/ui.tsx
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (21%) 1/5 entries 294/312 depende
+ncies 17/87 modules 70 active 
+ ...u/orca/workspaces/job-rescue-guide/volute/mini/node_modules/tslib/tslib.es
+6.mjs
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (20%) 1/5 entries 372/379 depende
+ncies 27/123 modules 78 active 
+ ...lute/mini/node_modules/@babel/runtime/helpers/esm/unsupportedIterableToArr
+ay.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (20%) 1/5 entries 378/402 depende
+ncies 31/127 modules 94 active 
+ .../volute/mini/node_modules/@babel/runtime/helpers/esm/objectWithoutProperti
+es.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (43%) 3/5 entries 434/435 depende
+ncies 119/134 modules 15 active 
+ ...te/mini/node_modules/@babel/runtime/helpers/esm/objectWithoutPropertiesLoo
+se.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ sealing (76%)  
+ after chunk optimization
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ sealing (88%)  
+ runtime requirements
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ sealing (92%) asset processing 
+ CssMinimizerPlugin
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ sealing (92%) asset processing 
+ RealContentHashPlugin
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+✔ Webpack
+  Compiled successfully in 2.31s
+

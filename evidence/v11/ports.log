@@ -1,0 +1,36 @@
+WWR 2026-12-14
+3168 home 200
+保底2万无门槛 ['高薪诱导'] demo False jobs 0 ai False
+变相贷款购车 ['变相贷款购车'] demo False jobs 0 ai False
+分期买车跑货运 ['分期买车'] demo False jobs 0 ai False
+无需贷款购车 [] demo False jobs 0 ai False
+events decline {"accepted":false}
+reports invalid 422
+3169 home 200
+保底2万无门槛 ['高薪诱导'] demo False jobs 0 ai False
+变相贷款购车 ['变相贷款购车'] demo False jobs 0 ai False
+分期买车跑货运 ['分期买车'] demo False jobs 0 ai False
+无需贷款购车 [] demo False jobs 0 ai False
+events decline {"accepted":false}
+reports invalid 422
+8168 docs 200
+保底2万无门槛 ['高薪诱导'] demo False jobs 0 ai False
+变相贷款购车 ['变相贷款购车'] demo False jobs 0 ai False
+分期买车跑货运 ['分期买车'] demo False jobs 0 ai False
+无需贷款购车 [] demo False jobs 0 ai False
+events decline {"accepted":false}
+reports invalid 422
+3170 home 200
+保底2万无门槛 ['高薪诱导'] demo True jobs 0 ai False
+变相贷款购车 ['变相贷款购车'] demo True jobs 0 ai False
+分期买车跑货运 ['分期买车'] demo True jobs 0 ai False
+无需贷款购车 [] demo True jobs 1 ai False
+events decline {"accepted":false}
+reports invalid 422
+8170 docs 200
+保底2万无门槛 ['高薪诱导'] demo True jobs 0 ai False
+变相贷款购车 ['变相贷款购车'] demo True jobs 0 ai False
+分期买车跑货运 ['分期买车'] demo True jobs 0 ai False
+无需贷款购车 [] demo True jobs 1 ai False
+events decline {"accepted":false}
+reports invalid 422

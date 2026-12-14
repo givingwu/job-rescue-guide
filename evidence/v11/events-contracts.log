@@ -1,0 +1,74 @@
+/Users/mountainwu/orca/workspaces/job-rescue-guide/volute/.venv/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_funnel (api.test_events.Events.test_funnel) ... ok
+test_private (api.test_events.Events.test_private) ... ok
+test_s29_s31 (api.test_events.Events.test_s29_s31) ... ok
+test_city (api.test_guide.Cases.test_city) ... ok
+test_closed (api.test_guide.Cases.test_closed) ... ok
+test_experience (api.test_guide.Cases.test_experience) ... ok
+test_fallback (api.test_guide.Cases.test_fallback) ... ok
+test_gap (api.test_guide.Cases.test_gap) ... ok
+test_risk (api.test_guide.Cases.test_risk) ... ok
+test_sources (api.test_guide.Cases.test_sources) ... ok
+test_verified_evidence (api.test_guide.Cases.test_verified_evidence) ... ok
+test_contract (api.test_matrix.Matrix.test_contract) ... ok
+test_untrusted_output (api.test_matrix.Matrix.test_untrusted_output) ... ok
+test_matrix (api.test_pilot.Pilot.test_matrix) ... ok
+test_report (api.test_pilot.Pilot.test_report) ... ok
+test_source (api.test_pilot.Pilot.test_source) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.380s
+
+OK
+synthetic funnel {'local_only': True, 'mature': True, 'platform': 'web', 'cohort': '2026-12-14', 'plans': 2, 'shown': 1, 'applications': 1, 'interviews': 1, 'joined': 1, 'first_ms': 150, 'unmatched': 0.5, 'apply_rate': 1.0, 'interview_rate': 1.0, 'joined_rate': 0.5, 'sources': {'platform': 1.0, 'external': 0.0}, 'offer_n': 1, 'offer_mean': 3, 'offer_median': 3, 'feedback': {'plan': 1.0, 'shown': 1.0, 'apply': 1.0}}
+S01 PASS AI 深度分析 · 请复核
+S02 PASS AI 深度分析 · 请复核
+S03 PASS AI 深度分析 · 请复核
+S04 PASS AI 深度分析 · 请复核
+S05 PASS AI 深度分析 · 请复核
+S06 PASS AI 深度分析 · 请复核
+S07 PASS AI 深度分析 · 请复核
+S08 PASS AI 深度分析 · 请复核
+S09 PASS AI 深度分析 · 请复核
+S10 PASS AI 深度分析 · 请复核
+S11 PASS AI 深度分析 · 请复核
+S12 PASS AI 深度分析 · 请复核
+S13 PASS AI 深度分析 · 请复核
+S14 PASS AI 深度分析 · 请复核
+S15 PASS AI 深度分析 · 请复核
+S16 PASS AI 深度分析 · 请复核
+S17 PASS AI 深度分析 · 请复核
+S18 PASS AI 深度分析 · 请复核
+S19 PASS AI 深度分析 · 请复核
+S20 PASS AI 深度分析 · 请复核
+S21 PASS AI 深度分析 · 请复核
+S22 PASS AI 深度分析 · 请复核
+S23 PASS AI 深度分析 · 请复核
+S24 PASS AI 深度分析 · 请复核
+S25 PASS 当前为规则模式
+S26 PASS 当前为规则模式
+S27 PASS 当前为规则模式
+S28 PASS 当前为规则模式
+S29 PASS 当前为规则模式
+S30 PASS 当前为规则模式
+S31 PASS AI 深度分析 · 请复核
+S32 PASS AI 深度分析 · 请复核
+S33 PASS 当前为规则模式 · AI 暂不可用
+S34 PASS 当前为规则模式 · AI 暂不可用
+S35 PASS 当前为规则模式 · AI 暂不可用
+S36 PASS 当前为规则模式 · AI 暂不可用
+S37 PASS 当前为规则模式 · AI 暂不可用
+S38 PASS 当前为规则模式 · AI 暂不可用
+S39 PASS AI 深度分析 · 请复核
+S40 PASS AI 深度分析 · 请复核
+S41 PASS AI 深度分析 · 请复核
+S42 PASS AI 深度分析 · 请复核
+S43 PASS AI 深度分析 · 请复核
+S44 PASS 当前为规则模式
+S45 PASS AI 深度分析 · 请复核
+S46 PASS AI 深度分析 · 请复核
+S47 PASS 当前为规则模式
+S48 PASS 当前为规则模式 · AI 暂不可用
+S49 PASS 当前为规则模式 · AI 暂不可用
+S50 PASS 当前为规则模式 · 今日 AI 次数已用完

@@ -1,0 +1,23 @@
+
+> mini@1.0.0 test
+> node test.cjs
+
+PASS 画像 {
+  city: '杭州',
+  role: '电商运营',
+  skill: 'Excel',
+  years: '2',
+  degree: 3,
+  floor: '',
+  target: '',
+  remote: false,
+  stay: false
+}
+PASS 复制参数 脉脉 https://maimai.cn/
+PASS 复制参数 猎聘 https://www.liepin.com/
+PASS 复制参数 国家社会保险公共服务平台 https://si.12333.gov.cn/
+PASS 清单 [ 0 ]
+PASS JD 「缴纳服装费」请暂停操作，核实企业，切勿转账。硬条件与差距仅按关键词初筛，未填写不代表不具备。请人工核对年限范围、专业与证书。核对 · 岗位要求 → 学历可能不足核对 · 岗位要求 → 经验可能不足核对 · 岗位要求 → Excel 已提及，SQL 未填写，核实后补证据薪资待确认求职防骗　拒绝押金、刷单和培训贷。遇可疑招聘请留证并向平台举报。举报不良信息 · 复制网址
+PASS 车辆月供代扣与社保对照
+PASS 微信匿名统计默认关闭、授权、撤回
+PASS 清除
