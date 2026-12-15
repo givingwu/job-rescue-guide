@@ -35,7 +35,7 @@ for name, port, cmd, cwd in [
             print(port, "occupied")
             continue
     with open("evidence/v11/" + name + ".log", "w") as f:
-        env = {k: v for k, v in os.environ.items() if not k.startswith(("JOB_", "AI_"))}
+        env = {k: v for k, v in os.environ.items() if not k.startswith(("JOB_", "AI_", "DEEPSEEK_"))}
         p = subprocess.Popen(
             cmd + ["--port", str(port)],
             cwd=cwd,

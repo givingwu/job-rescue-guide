@@ -69,9 +69,7 @@ assert len(cases) == 50
 class Matrix(unittest.TestCase):
     setUp = test_pilot.Pilot.setUp
 
-    @patch.dict(
-        os.environ, AI_URL="https://example.invalid", AI_MODEL="mock", AI_KEY="mock"
-    )
+    @patch.dict(os.environ, clear=True, DEEPSEEK_API_KEY="mock")
     @patch.object(main, "ai", True)
     @patch.object(advisor.httpx.AsyncClient, "post")
     def test_contract(self, post):
@@ -85,6 +83,15 @@ class Matrix(unittest.TestCase):
                         self.store.permit(device)
 
                 def respond(url, headers, json):
+                    self.assertEqual(url, advisor.DEEPSEEK_URL)
+                    self.assertEqual(json["model"], "deepseek-flash")
+                    self.assertEqual(json["response_format"], {"type": "json_object"})
+                    self.assertNotIn("demo-", str(json))
+                    self.assertNotIn(device, str(json))
+                    self.assertEqual(
+                        set(data.loads(json["messages"][1]["content"])),
+                        {"skills", "required", "group", "stay", "remote", "candidates"},
+                    )
                     ids = [
                         j["job_id"]
                         for j in data.loads(json["messages"][1]["content"])[
@@ -118,7 +125,12 @@ class Matrix(unittest.TestCase):
                     return Mock(
                         **{
                             "json.return_value": dict(
-                                choices=[dict(message=dict(content=content))]
+                                choices=[
+                                    dict(
+                                        finish_reason="stop",
+                                        message=dict(content=content),
+                                    )
+                                ]
                             )
                         }
                     )
@@ -164,11 +176,26 @@ class Matrix(unittest.TestCase):
                 retry = 33 <= n <= 38 or n == 49
                 self.assertEqual(post.call_count, 0 if blocked else 2 if retry else 1)
                 self.assertEqual("规则模式" in r["mode"], blocked or retry or n == 48)
-                print(f"S{n:02} PASS", r["mode"])
+                status = (
+                    "risk"
+                    if n in range(25, 31)
+                    else "fraud"
+                    if n == 44
+                    else "declined"
+                    if n == 47
+                    else "quota"
+                    if n == 50
+                    else "timeout"
+                    if n == 48
+                    else "invalid"
+                    if n == 49
+                    else "unsafe"
+                    if retry
+                    else "mock_ok"
+                )
+                print(f"S{n:02} PASS {status} attempts={post.call_count}", r["mode"])
 
-    @patch.dict(
-        os.environ, AI_URL="https://example.invalid", AI_MODEL="mock", AI_KEY="mock"
-    )
+    @patch.dict(os.environ, clear=True, DEEPSEEK_API_KEY="mock")
     @patch.object(main, "ai", True)
     @patch.object(advisor.httpx.AsyncClient, "post")
     def test_untrusted_output(self, post):
@@ -176,7 +203,7 @@ class Matrix(unittest.TestCase):
             section=advisor.sections[0],
             method=advisor.methods[0],
             gap=advisor.gaps[0],
-            order=["demo-0"],
+            order=["c0"],
         )
         for change in [
             dict(order=["invented"]),
@@ -188,7 +215,12 @@ class Matrix(unittest.TestCase):
             post.return_value = Mock(
                 **{
                     "json.return_value": dict(
-                        choices=[dict(message=dict(content=data.dumps(good | change)))]
+                        choices=[
+                            dict(
+                                finish_reason="stop",
+                                message=dict(content=data.dumps(good | change)),
+                            )
+                        ]
                     )
                 }
             )

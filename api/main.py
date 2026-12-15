@@ -1,4 +1,4 @@
-import os, re
+import re
 from . import pilot, advisor, metrics
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
@@ -176,7 +176,7 @@ def experience(line):
             return int(m[1]) if m[1].isdigit() else "零一二三四五六七八九十".index(m[1])
 
 
-ai = all(os.getenv(k) for k in ("AI_URL", "AI_KEY", "AI_MODEL"))
+ai = advisor.configuration() is not None
 
 
 def eligible(source, expires, day, risks):
@@ -345,7 +345,7 @@ async def guide(p: Profile):
         tip = "暂停投递，切勿转账。"
     elif fraud_request:
         tip = "不能编造经历或证书。请仅使用真实经历。"
-    elif p.consent and p.jd and ai:
+    elif p.consent and p.jd.strip() and ai:
         try:
             advice = await advisor.advise(
                 store,

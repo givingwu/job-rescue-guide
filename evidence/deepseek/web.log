@@ -1,0 +1,14 @@
+INFO:     Started server process [91070]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+1360 passed optimize, confirm, persist, report, hide
+390 passed optimize, confirm, persist, report, hide
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [91070]
+PASS Web default off, opt-in funnel, withdrawal and reload [ 'plan', 'shown', 'apply', 'interview', 'offer', 'joined' ]
+1360 PASS vehicle payroll risk and social insurance control
+1360 passed
+390 PASS vehicle payroll risk and social insurance control
+390 passed

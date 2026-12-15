@@ -1,0 +1,101 @@
+
+> mini@1.0.0 build
+> node ../sync.mjs && taro build --type weapp
+
+👽 Taro v4.1.9
+
+Tips:
+1. 建议开启持久化缓存功能，能有效提升二次编译速度，详情请参考: https://docs.taro.zone/docs/config-detail#cache。
+
+
+
+● Webpack █████████████████████████  (0%)  
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (10%) 0/5 entries 5/5 dependencie
+s 0/5 modules 1 active 
+ babel-loader › src/app.config.ts
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (20%) 1/5 entries 5/5 dependencie
+s 1/5 modules 4 active 
+ ...l-loader › node_modules/@tarojs/webpack5-runner/dist/template/custom-wrapp
+er.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (21%) 1/5 entries 26/90 dependenc
+ies 2/17 modules 15 active 
+ css-loader › postcss-loader › src/pages/index/style.css
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (21%) 1/5 entries 253/278 depende
+ncies 14/79 modules 40 active 
+ babel-loader › node_modules/@tarojs/runtime/dist/dom-external/element.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (20%) 1/5 entries 308/319 depende
+ncies 17/93 modules 76 active 
+ ...u/orca/workspaces/job-rescue-guide/volute/mini/node_modules/tslib/tslib.es
+6.mjs
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (21%) 1/5 entries 376/382 depende
+ncies 29/125 modules 77 active 
+ ...scue-guide/volute/mini/node_modules/@babel/runtime/helpers/esm/readOnlyErr
+or.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (21%) 1/5 entries 402/409 depende
+ncies 37/130 modules 93 active 
+ ...te/mini/node_modules/@babel/runtime/helpers/esm/objectWithoutPropertiesLoo
+se.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (43%) 3/5 entries 434/435 depende
+ncies 123/134 modules 11 active 
+ babel-loader › node_modules/@tarojs/api/dist/interceptor/index.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ sealing (70%) finish module graph 
+ InnerGraphPlugin
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ sealing (88%)  
+ runtime requirements
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ sealing (92%) asset processing 
+ CssMinimizerPlugin
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ sealing (92%) asset processing 
+ RealContentHashPlugin
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+✔ Webpack
+  Compiled successfully in 2.03s
+
+
+> mini@1.0.0 test
+> node test.cjs
+
+PASS 画像 {
+  city: '杭州',
+  role: '电商运营',
+  skill: 'Excel',
+  years: '2',
+  degree: 3,
+  floor: '',
+  target: '',
+  remote: false,
+  stay: false
+}
+PASS 复制参数 脉脉 https://maimai.cn/
+PASS 复制参数 猎聘 https://www.liepin.com/
+PASS 复制参数 国家社会保险公共服务平台 https://si.12333.gov.cn/
+PASS 清单 [ 0 ]
+PASS JD 「缴纳服装费」请暂停操作，核实企业，切勿转账。硬条件与差距仅按关键词初筛，未填写不代表不具备。请人工核对年限范围、专业与证书。核对 · 岗位要求 → 学历可能不足核对 · 岗位要求 → 经验可能不足核对 · 岗位要求 → Excel 已提及，SQL 未填写，核实后补证据薪资待确认求职防骗　拒绝押金、刷单和培训贷。遇可疑招聘请留证并向平台举报。举报不良信息 · 复制网址
+PASS 车辆月供代扣与社保对照
+PASS 微信匿名统计默认关闭、授权、撤回
+PASS 清除
